@@ -1,0 +1,57 @@
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  justify-items: center;
+  align-items: center;
+  row-gap: 20px;
+  column-gap: 0; 
+  margin: 20px auto 0;
+  width: 100%;
+  max-width: 750px;
+  transition: all 0.3s ease;
+}
+
+.hero-card {
+  width: 220px;
+  height: 350px;
+  background-color: #ffffff;
+  color: black;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn{
+  width: 150px;
+  border-radius: 15px;
+}
+.hero-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.hero-info {
+  padding: 8px;
+  text-align: center;
+}
+
+.hero-name {
+  margin: 4px 0;
+  font-weight: bold;
+}
+
+
+@media (max-width: 992px) {
+  .hero-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-grid {
+    grid-template-columns: repeat(1, 1fr);
+    max-width: 240px;
+  }
+}
